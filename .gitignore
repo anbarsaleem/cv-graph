@@ -1,0 +1,16 @@
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/
+.obsidian/hotkeys.json
+
+# Syncthing
+.stfolder/
+.stversions/
+.stignore
+
+# OS
+.DS_Store
+Thumbs.db
+Software Engineer at AT&T.md
+Untitled.canvas
