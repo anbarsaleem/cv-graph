@@ -1,71 +1,53 @@
 # CV Knowledge Graph
 
-> Personal knowledge graph for resume tailoring. 77 pages.
+A structured knowledge graph of my professional experience — skills, projects, roles, and education — stored as an interconnected Obsidian vault.
 
-## Quick Start
+**[View the interactive graph →](https://anbarsaleem.com/#cv-graph)**
 
-### Viewing
-Open this folder in **Obsidian** for the full graph view experience:
-- **Graph View** → See all skills, projects, and roles as a visual network
-- **Backlinks** → Click any skill to see which projects use it
-- **Search** → Full-text search across all pages
+## What is this?
 
-### Updating Your Vault
+Instead of a flat resume, this repo represents my career as a network of connected nodes. Each skill links to the projects that use it, each project links to the role where it was built, and every connection tells a story about how my experience fits together.
 
-**When you complete a new project:**
-1. Copy `templates/new-project.md` to `projects/your-project.md`
-2. Fill in the frontmatter (skills, metrics, role)
-3. Update relevant skill pages to link back to this project
-4. Add to `index.md` under Projects
-5. Append to `log.md`
-
-**When you learn a new skill:**
-1. Copy `templates/new-skill.md` to `skills/your-skill.md`
-2. Fill in proficiency and related skills
-3. Link from any projects that use it
-4. Add to `index.md` under Skills
-
-**When you start a new role:**
-1. Create a new page in `roles/` 
-2. Link to projects done at that role
-3. List skills used
-
-### Resume Tailoring
-
-The primary tailoring workflow is the multi-agent pipeline in `~/Desktop/Jobs/CLAUDE.md` (Writer→Critic agents via Claude Code). See `queries/claude-code-guide.md` for details.
-
-For quick keyword matching without Claude Code:
-```bash
-python3 scripts/tailor_resume.py --job "job-description.txt"
-```
+The graph is visualized as an interactive force-directed network on [my personal site](https://anbarsaleem.com), automatically updated every time I push changes here.
 
 ## Structure
 
 ```
 cv-graph/
-├── skills/       ← 50 skill pages
-├── projects/     ← 16 project pages  
-├── roles/        ← 9 role pages
-├── education/    ← 2 education pages
-├── templates/    ← New page templates
-├── scripts/      ← Tailoring script
-├── raw/          ← Source material
-├── queries/      ← Tailoring results & guides
-├── index.md      ← Content catalog
-├── log.md        ← Action log
-└── SCHEMA.md     ← Conventions & taxonomy
+├── skills/       ← 50 technical skills with proficiency levels
+├── projects/     ← 16 projects with metrics and resume bullets
+├── roles/        ← 9 professional roles with responsibilities
+├── education/    ← 2 degrees
+├── templates/    ← Templates for adding new entries
+├── scripts/      ← Graph data generator
+├── graph.json    ← Auto-generated graph data for visualization
+├── index.md      ← Full content catalog
+└── SCHEMA.md     ← Frontmatter conventions
 ```
 
-## Sync
+## How it works
 
-This vault is synced via Syncthing across devices. See `queries/syncthing-setup.md` for setup on your other devices.
+Every page is a Markdown file with YAML frontmatter and `[[wikilinks]]` to related pages:
 
-## Status
+- **Skills** track proficiency level and link to projects/roles that use them
+- **Projects** contain resume bullets, quantitative metrics, and skill links
+- **Roles** list company, dates, responsibilities, and project links
+- **Education** tracks degrees and status
 
-- [x] Vault created (77 pages)
-- [x] Syncthing configured on WSL
-- [x] Claude Code integration documented
-- [x] Experience updates applied (2026-06-30): hackathon, Packer/AMI, GPU inference, OMSCS courses
-- [ ] Syncthing installed on Mac (TODO: `brew install syncthing`)
-- [ ] Syncthing installed on iPhone (TODO: Install Syncthing-Fork from App Store)
-- [ ] Devices paired and syncing
+A [GitHub Action](.github/workflows/generate-graph.yml) parses all pages on push, extracts the link graph, and generates `graph.json` — which powers the [interactive visualization](https://anbarsaleem.com/#cv-graph) on my site.
+
+## Viewing locally
+
+Open this folder in [Obsidian](https://obsidian.md) for the full graph view, backlinks, and search.
+
+## Adding entries
+
+```bash
+# New skill
+cp templates/new-skill.md skills/your-skill.md
+
+# New project
+cp templates/new-project.md projects/your-project.md
+```
+
+Fill in the frontmatter, add `[[wikilinks]]` to related pages, and update `index.md`.

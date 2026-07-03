@@ -1,0 +1,34 @@
+name: Generate Graph Data
+
+on:
+  push:
+    branches: [main]
+    paths: ["**/*.md"]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate graph.json
+        run: python scripts/generate_graph.py
+
+      - name: Commit graph.json if changed
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: update graph.json"
+          file_pattern: graph.json
+
+      - name: Trigger Vercel rebuild
+        if: env.VERCEL_DEPLOY_HOOK != ''
+        run: curl -X POST "$VERCEL_DEPLOY_HOOK"
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}

@@ -9,6 +9,11 @@
 .stversions/
 .stignore
 
+# Sensitive / personal
+raw/
+queries/syncthing-setup.md
+queries/tailored-*.md
+
 # OS
 .DS_Store
 Thumbs.db
