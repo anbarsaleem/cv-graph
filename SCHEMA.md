@@ -66,7 +66,7 @@ Roles:
 - **Type:** skill, project, role, education, metric
 - **Skill categories:** language, framework, tool, platform, database, infrastructure, methodology
 - **Project domains:** infrastructure, automation, ai-ml, web, mobile, devops, observability, security, vr
-- **Companies:** att, artemis-ops, genmab, ups, colgate-palmolive, njit, njit-robotics-club, personal
+- **Companies:** parachute-health, att, artemis-ops, genmab, ups, colgate-palmolive, njit, njit-robotics-club, personal
 
 ## Page Thresholds
 - Create a skill page for every technical skill used in 1+ projects

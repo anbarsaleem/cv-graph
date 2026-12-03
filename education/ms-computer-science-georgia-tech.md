@@ -1,7 +1,7 @@
 ---
 title: MS Computer Science — Georgia Tech
 created: 2026-06-28
-updated: 2026-06-30
+updated: 2026-12-03
 type: education
 tags: [education, tech]
 institution: Georgia Institute of Technology
@@ -19,6 +19,7 @@ status: In Progress
 - **Graduate OS** — C, C++, Go, gRPC, Protobuf, concurrency primitives (mutexes, condition variables), socket programming. Covers the full distributed systems service stack minus Rust.
 - **Intro to Information Security** — Security fundamentals, threat modeling, cryptography
 - **GPU Hardware and Software** — GPU architecture, CUDA programming, parallel computing
+- **Advanced Operating Systems** (Fall 2026)
 
 ### Projects
 - [[Concurrent File Transfer System]] (Graduate OS course project)

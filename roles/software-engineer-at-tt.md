@@ -1,11 +1,11 @@
 ---
 title: Software Engineer at AT&T
 created: 2026-06-28
-updated: 2026-06-30
+updated: 2026-12-03
 type: role
 tags: [role, atandt]
 company: AT&T
-dates: "Jul 2025 - Present"
+dates: "Jul 2025 - Aug 2026"
 type_label: Full-time
 projects: [[Infrastructure Validation Tool]], [[Cicd Pipeline Platform]], [[Zero Touch Vpn Provisioning]], [[Packer AMI Pipeline]], [[Redfish API Server Profiler]]
 skills_used: [[Python]], [[Libvirt]], [[Docker]], [[CI/CD]], [[Devops]], [[Azure]], [[IaC]], [[Strongswan]], [[IKEv2]], [[Vpn]], [[MDM]], [[Linux]], [[Packer]], [[Aws]], [[GitHub Actions]], [[REST API]], [[Api]]
@@ -13,7 +13,7 @@ skills_used: [[Python]], [[Libvirt]], [[Docker]], [[CI/CD]], [[Devops]], [[Azure
 
 # Software Engineer at AT&T
 
-**AT&T** · Full-time · Jul 2025 - Present
+**AT&T** · Full-time · Jul 2025 - Aug 2026
 
 ## Responsibilities
 
@@ -34,4 +34,4 @@ skills_used: [[Python]], [[Libvirt]], [[Docker]], [[CI/CD]], [[Devops]], [[Azure
 [[Infrastructure Validation Tool]], [[Cicd Pipeline Platform]], [[Zero Touch Vpn Provisioning]], [[Packer AMI Pipeline]], [[Redfish API Server Profiler]]
 
 ## Related Roles
-<!-- Link to related roles -->
+[[Lead Automation Engineer at Parachute Health]]
