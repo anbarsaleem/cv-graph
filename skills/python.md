@@ -1,7 +1,7 @@
 ---
 title: Python
 created: 2026-06-28
-updated: 2026-06-29
+updated: 2026-12-03
 type: skill
 tags: [skill, language]
 proficiency: expert
@@ -14,6 +14,8 @@ related: [[Linux]], [[Docker]]
 Technical skill in Python. Proficiency: **Expert**.
 
 ## Used In
+- [[n8n Automation Platform]]
+- [[Lead Automation Engineer at Parachute Health]]
 - [[AI Compliance Forms]]
 - [[Infrastructure Validation Tool]]
 - [[AI Course Mentor]]

@@ -79,3 +79,13 @@ When adding new content, append:
 4. Add entry to index.md under Projects
 5. Append to this log
 6. Update SCHEMA.md tag taxonomy if new categories needed
+
+## [2026-12-03] ingest | Lead Automation Engineer at Parachute Health
+- Added role page: roles/lead-automation-engineer-parachute-health.md
+- Added projects: claude-apps-deployment-pipeline, security-agent-coverage-audit, okta-terraform-migration, n8n-automation-platform
+- Added skills: [[Okta]], [[HashiCorp Vault]], [[n8n]]
+- Updated skill backlinks: terraform, github-actions, aws, iac, cicd, python, generative-ai, observability
+- Updated role: [[Software Engineer at AT&T]] dates Jul 2025 - Aug 2026
+- Updated education: added Advanced Operating Systems (Fall 2026)
+- Updated index.md and SCHEMA.md company tags
+- Source: Anbar_Saleem_Resume_5.pdf (Dec 2026)
